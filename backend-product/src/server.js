@@ -18,6 +18,7 @@ const downloadRoutes = require('./routes/downloadRoutes');
 const errorHandler = require('./middleware/errorHandler');
 
 
+
 app.use(cors());
 
 // Paystack's webhook signature is computed over the RAW request body, so this
@@ -83,6 +84,7 @@ app.use('/api/payments', paymentRoutes);
 app.use('/api/purchases', purchaseRoutes);
 app.use('/api/downloads', downloadRoutes);
 app.use('/api/news', require('./routes/newsRoutes'));
+app.use("/api/schemes", require("./routes/schemes"));
 
 // 404 handler
 app.use((req, res) => {
