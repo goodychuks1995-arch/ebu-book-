@@ -1,6 +1,6 @@
 const express = require("express");
 const router = express.Router();
-const supabase = require('../config/supabase'); // your existing service-role client
+const { supabase } = require('../config/supabase'); // your existing service-role client
 
 const BUCKET = "Scheme of work"; // exact bucket id
 
